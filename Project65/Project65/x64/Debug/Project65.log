@@ -1,3 +1,0 @@
-﻿  FileName.cpp
-C:\Users\枫\source\repos\my-code\Project65\Project65\FileName.cpp(121,6): warning C4326: “main”的返回类型应为“int”而非“void”
-LINK : fatal error LNK1104: 无法打开文件“C:\Users\枫\source\repos\my-code\Project65\x64\Debug\Project65.exe”

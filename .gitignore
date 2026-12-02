@@ -1,0 +1,11 @@
+# Visual Studio 编译输出与用户设置
+.vs/
+bin/
+obj/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
