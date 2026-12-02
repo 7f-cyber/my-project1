@@ -10,3 +10,8 @@ Release/
 *.VC.db
 *.VC.opendb
 *.exe
+
+# 不纳入仓库的练习目录
+ConsoleApp*/
+ConsoleApplication*/
+pta-1001/
